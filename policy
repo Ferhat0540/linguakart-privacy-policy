@@ -1,0 +1,137 @@
+# LinguaKart Gizlilik Politikası
+
+**Son Güncelleme:** 2024
+
+LinguaKart ("biz", "bizim", "uygulama") olarak, kullanıcılarımızın gizliliğine önem veriyoruz. Bu Gizlilik Politikası, LinguaKart uygulamasını kullanırken toplanan, kullanılan ve paylaşılan bilgiler hakkında sizi bilgilendirmek için hazırlanmıştır.
+
+## 1. Toplanan Veriler
+
+### 1.1. Kişisel Veriler
+LinguaKart **hiçbir kişisel veri toplamaz**. Uygulama kullanımı sırasında:
+- İsim, e-posta, telefon numarası gibi kişisel bilgiler toplanmaz
+- Konum bilgisi toplanmaz
+- Cihaz kimliği toplanmaz
+- Kullanıcı hesabı oluşturulmaz
+
+### 1.2. Kullanım Verileri
+Uygulama, sadece cihazınızda (local storage) saklanan aşağıdaki verileri toplar:
+- **İlerleme Verileri:** Çalışılan kart sayısı, doğru/yanlış cevap sayıları
+- **İstatistikler:** Günlük çalışma süresi, seri (streak) bilgisi
+- **Kategori İlerlemesi:** Her kategori için tamamlanan kart sayısı
+- **Gamification Verileri:** Seviye, puan, rozet bilgileri
+
+**Önemli:** Bu veriler sadece cihazınızda saklanır ve hiçbir zaman sunucuya gönderilmez.
+
+## 2. Veri Saklama
+
+### 2.1. Yerel Saklama
+Tüm kullanıcı verileri cihazınızda (local storage) saklanır:
+- Android: `SharedPreferences` ve dosya sistemi
+- Veriler sadece cihazınızda bulunur
+- Uygulama silindiğinde tüm veriler silinir
+
+### 2.2. Bulut Saklama
+- Veriler bulut sunucularında saklanmaz
+- Veri yedekleme yapılmaz
+- Cihaz değişikliğinde veriler aktarılmaz
+
+## 3. Veri Paylaşımı
+
+### 3.1. Üçüncü Parti Servisler
+LinguaKart, kullanıcı verilerini **hiçbir üçüncü parti servisle paylaşmaz**:
+- Analytics servisleri kullanılmaz (Firebase Analytics, Google Analytics vb.)
+- Reklam servisleri kullanılmaz (AdMob vb.)
+- Sosyal medya entegrasyonu yoktur
+- Veri analiz servisleri kullanılmaz
+
+### 3.2. İçerik Yükleme
+Uygulama, eğitim içeriğini (kelime listeleri) GitHub üzerinden yükler:
+- **GitHub:** Açık kaynak kod deposu
+- İçerik yükleme anonimdir
+- Kullanıcı verileri GitHub'a gönderilmez
+- Sadece eğitim içeriği (JSON dosyaları) indirilir
+
+## 4. Çocukların Gizliliği
+
+LinguaKart, 13 yaş altı çocukların bilinçli olarak kişisel bilgilerini toplamaz. Uygulama, çocukların güvenli bir şekilde kullanabileceği şekilde tasarlanmıştır:
+- Kişisel veri toplanmaz
+- Sosyal medya entegrasyonu yoktur
+- Çevrimiçi etkileşim yoktur
+
+## 5. Veri Güvenliği
+
+### 5.1. Güvenlik Önlemleri
+- Tüm veriler cihazınızda şifrelenmemiş olarak saklanır (local storage)
+- İnternet bağlantısı sadece içerik yükleme için kullanılır
+- Veri aktarımı yapılmaz
+
+### 5.2. Veri Kaybı
+- Veriler sadece cihazınızda saklandığı için:
+  - Cihazınızı sildiğinizde veriler silinir
+  - Uygulamayı kaldırdığınızda veriler silinir
+  - Cihazınızı sıfırladığınızda veriler silinir
+
+## 6. Çerezler ve Takip Teknolojileri
+
+LinguaKart **çerez veya takip teknolojileri kullanmaz**:
+- Çerezler kullanılmaz
+- Web beacons kullanılmaz
+- Takip teknolojileri kullanılmaz
+- Reklam kimlikleri kullanılmaz
+
+## 7. Üçüncü Parti Linkler
+
+Uygulama içinde **hiçbir üçüncü parti link bulunmaz**:
+- Dış web sitelerine link yoktur
+- Reklam linkleri yoktur
+- Sosyal medya linkleri yoktur
+
+## 8. Kullanıcı Hakları
+
+### 8.1. Veri Erişimi
+Verileriniz sadece cihazınızda olduğu için:
+- Verilerinize uygulama içinden erişebilirsiniz
+- İstatistikler ekranından tüm verilerinizi görebilirsiniz
+
+### 8.2. Veri Silme
+Verilerinizi silmek için:
+- Uygulamayı kaldırın (tüm veriler silinir)
+- Uygulama ayarlarından "Verileri Temizle" seçeneğini kullanın (gelecekte eklenecek)
+
+## 9. Gizlilik Politikası Değişiklikleri
+
+Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli değişiklikler yapıldığında:
+- Uygulama içinde bildirim gösterilecektir
+- Bu sayfa güncellenecektir
+- "Son Güncelleme" tarihi değiştirilecektir
+
+## 10. İletişim
+
+Gizlilik Politikası hakkında sorularınız varsa:
+- **E-posta:** [E-posta adresinizi buraya ekleyin]
+- **Web Sitesi:** [Web sitenizi buraya ekleyin]
+
+## 11. Yasal Uyumluluk
+
+Bu Gizlilik Politikası aşağıdaki yasal düzenlemelere uyumludur:
+- **GDPR (Genel Veri Koruma Yönetmeliği)** - Avrupa Birliği
+- **KVKK (Kişisel Verilerin Korunması Kanunu)** - Türkiye
+- **COPPA (Çocukların Çevrimiçi Gizliliğini Koruma Yasası)** - ABD
+
+## 12. Özet
+
+**LinguaKart:**
+- ✅ Kişisel veri toplamaz
+- ✅ Verileri sunucuya göndermez
+- ✅ Analytics kullanmaz
+- ✅ Reklam servisleri kullanmaz
+- ✅ Verileri sadece cihazda saklar
+- ✅ Üçüncü parti servislerle paylaşmaz
+
+**Tüm verileriniz sadece cihazınızda saklanır ve tamamen sizin kontrolünüzdedir.**
+
+---
+
+**Son Güncelleme:** 2024  
+**Versiyon:** 1.0
+
